@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Movie Explorer  - Consulta de Filmes</title>
+        <link rel="stylesheet" href="css/estilo.css" />
+    </head>
+    <body>
+        <h1>🎬 Movie Explorer</h1>
+
+        <section id="controles">
+            <div>
+                <input
+                    id="chaveApi"
+                    type="text"
+                    placeholder="Insira a Chave API"
+                />
+                <input
+                    id="campoBusca"
+                    type="text"
+                    placeholder="Buscar filme pelo nome"
+                />
+            </div>
+            <select id="filtroCatalogo">
+                <option value="">Todos os cátalogos</option>
+                <option value="movie">Filmes</option>
+                <option value="series">Séries</option>
+                <option value="episode">Epsódios</option>
+            </select>
+
+            <button onclick="ordenarPorNome()">Ordenar por Nome</button>
+            <button onclick="ordenarPorAno()">
+                Ordenar por ano
+            </button>
+        </section>
+
+        <section id="listaCatalogo"></section>
+
+        <script src="app.js"></script>
+    </body>
+</html>
